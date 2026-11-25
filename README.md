@@ -1,0 +1,32 @@
+# Rosalind solutions
+
+My solutions to [Rosalind](https://rosalind.info) problems: bioinformatics and programming exercises in Python.
+
+**Author:** Lesly Kelly Fähnrich · Chemist (M.Sc. Optics and Photonics, KIT) · Data Science
+Rosalind profile: <!-- add your Rosalind username link here -->
+
+## Why this repository
+
+I use Rosalind to practise Python and to learn the basics of bioinformatics (DNA, RNA, proteins, sequence analysis).
+Each solution is a short script that reads the Rosalind dataset from a file and writes the answer to a file.
+
+## Solved problems
+
+| Section | ID | Problem | Solution | Concepts |
+| --- | --- | --- | --- | --- |
+| Python Village | INI5 | [Working with Files](https://rosalind.info/problems/ini5/) | [ini5.py](python-village/ini5.py) | reading and writing files, loops |
+
+## How to run
+
+1. Download the dataset from the problem page and save it in the `data/` folder.
+2. From the repository folder, run:
+
+```bash
+python python-village/ini5.py
+```
+
+The answer is written to `data/output_ini5.txt`. Datasets and outputs are not stored in this repository (see `.gitignore`).
+
+## Tools
+
+Python 3.12 · VS Code · Git
