@@ -22,6 +22,11 @@ Each solution is a short script that reads the Rosalind dataset from a file and 
 | Bioinformatics Stronghold | DNA | [Counting DNA Nucleotides](https://rosalind.info/problems/dna/) | [dna.py](bioinformatics-stronghold/dna.py) | counting, dictionaries |
 
 | Bioinformatics Stronghold | RNA | [Transcribing DNA into RNA](https://rosalind.info/problems/rna/) | [rna.py](bioinformatics-stronghold/rna.py) | loops, string building |
+
+| Bioinformatics Stronghold | REVC | [Complementing a Strand of DNA](https://rosalind.info/problems/revc/) | [revc.py](bioinformatics-stronghold/revc.py) | dictionaries, string reversal |
+
+| Bioinformatics Stronghold | FIB | [Rabbits and Recurrence Relations](https://rosalind.info/problems/fib/) | [fib.py](bioinformatics-stronghold/fib.py) | recurrence relations, dynamic programming, lists |
+
 ## How to run
 
 1. Download the dataset from the problem page and save it in the `data/` folder.
