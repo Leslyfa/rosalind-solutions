@@ -21,6 +21,7 @@ Each solution is a short script that reads the Rosalind dataset from a file and 
 
 | Bioinformatics Stronghold | DNA | [Counting DNA Nucleotides](https://rosalind.info/problems/dna/) | [dna.py](bioinformatics-stronghold/dna.py) | counting, dictionaries |
 
+| Bioinformatics Stronghold | RNA | [Transcribing DNA into RNA](https://rosalind.info/problems/rna/) | [rna.py](bioinformatics-stronghold/rna.py) | loops, string building |
 ## How to run
 
 1. Download the dataset from the problem page and save it in the `data/` folder.
