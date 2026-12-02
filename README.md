@@ -14,7 +14,12 @@ Each solution is a short script that reads the Rosalind dataset from a file and 
 
 | Section | ID | Problem | Solution | Concepts |
 | --- | --- | --- | --- | --- |
+
 | Python Village | INI5 | [Working with Files](https://rosalind.info/problems/ini5/) | [ini5.py](python-village/ini5.py) | reading and writing files, loops |
+
+| Python Village | INI6 | [Dictionaries](https://rosalind.info/problems/ini6/) | [ini6.py](python-village/ini6.py) | dictionaries, counting words |
+
+| Bioinformatics Stronghold | DNA | [Counting DNA Nucleotides](https://rosalind.info/problems/dna/) | [dna.py](bioinformatics-stronghold/dna.py) | counting, dictionaries |
 
 ## How to run
 
